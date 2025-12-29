@@ -1,4 +1,4 @@
-package com.eventbooking.backend;
+package com.event_ticket_booking.backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
